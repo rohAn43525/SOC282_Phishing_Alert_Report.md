@@ -1,0 +1,125 @@
+Incident Report – SOC282 (Phishing Alert – Deceptive Mail Detected)
+
+1️⃣ Alert Overview
+
+Alert Name: SOC282 – Phishing Alert – Deceptive Mail Detected
+
+Severity:
+
+Category: Phishing / Social Engineering
+
+Affected Asset: User Mailbox / Email System
+
+2️⃣ What Happened
+
+The security monitoring system found an email. This email was trying to trick the recipient.
+
+The email was trying to look like it came from a sender. It wanted the recipient to click on a link or open a bad attachment or give away their login details.
+
+3️⃣ Investigation Details
+
+🔍 Evidence Reviewed
+
+Sender email address
+
+Display name of sender
+
+Subject line
+
+Embedded URLs
+
+Attachments (if any)
+
+Email authentication results (SPF / DKIM / DMARC if
+
+🔎 Findings
+
+The senders email address did not look right.
+
+The senders name looked like a company we trust.
+
+The email was trying to create a sense of urgency.
+
+It had links that went to a website.
+
+There was no reason for this email to be sent.
+
+4️⃣ Threat Intelligence Checks
+
+Tools Used
+
+VirusTotal
+
+URL reputation lookup
+
+Domain WHOIS (if needed)
+
+Results
+
+The link in the email had a reputation.
+
+It looked like it was set up for phishing.
+
+5️⃣ MITRE ATT&CK Mapping
+
+Tactic: Initial Access
+
+Technique: Phishing (T1566)
+
+6️⃣ Verdict
+
+🚨 This was a real phishing attempt.
+
+The reason is that the senders identity was suspicious.
+
+The email was trying to trick the recipient.
+
+It had links, in it.
+
+It was trying to steal the recipients login details.
+
+7️⃣ Impact Assessment
+
+If the recipient had fallen for this phishing attempt it could have led to things.
+
+The recipients login details could have been stolen.
+
+The attacker could have gotten into the recipients mailbox.
+
+The attacker could have put malware on the recipients computer.
+
+The attacker could have used the recipients mailbox to send phishing emails.
+
+We did not see any evidence that the recipient fell for the phishing attempt.
+
+8️⃣ Incident Response Actions
+
+Immediate Actions Taken / Recommended
+
+We removed the email from the recipients mailbox.
+
+We blocked the senders email address.
+
+We blocked the link.
+
+We warned the recipient not to click on the link or open the attachment.
+
+We checked if the recipient had clicked on the link or opened the attachment.
+
+To prevent this from happening we should do a few things.
+
+We should make sure the recipient uses two-factor authentication.
+
+We should teach the recipient about phishing.
+
+We should make our email filters stronger.
+
+We should use DMARC/SPF/DKIM to protect our emails.
+
+We should watch out for phishing attempts.
+
+9️⃣ Analyst
+
+This was a real phishing attempt. The attacker was trying to trick the recipient.
+
+We stopped the attack quickly so the recipients login details are safe.
